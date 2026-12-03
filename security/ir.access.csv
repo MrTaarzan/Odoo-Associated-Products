@@ -1,0 +1,3 @@
+id,name,model_id,group_id/id,operation,domain
+access_sale_order,Sale Order Access,sale.order,base.group_user,crud,
+access_res_partner,Res Partner Access,res.partner,base.group_user,crud,
